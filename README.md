@@ -2,7 +2,7 @@
 
 Web developer in Toulouse, France 🇫🇷. I build and maintain **Drupal** sites: custom modules, themes and major upgrades, most recently to Drupal 11.
 
-I like knowing how things work under the hood, so I also run my own server, build small tools and languages, and keep up with AI. I'm working my way towards technical expertise, then software architecture.
+I like knowing how things work under the hood, so I also run my own server, build small tools and languages, automate whatever I can, and keep up with AI. I'm working my way towards technical expertise, then software architecture.
 
 ### Projects
 
