@@ -9,7 +9,7 @@ I like knowing how things work under the hood, so I also run my own server, buil
 - **[Pastel](https://projects.lucasvbr.dev/pastel/)**: my design system, with CSS tokens, plain CSS components and Svelte 5 components, tested in a real browser and published on npm ([source](https://github.com/LucasVbr/pastel))
 - **[Links](https://links.lucasvbr.dev)**: my links page, built with SvelteKit and Pastel, tested and deployed automatically to my own server
 - **[hono-pug](https://github.com/LucasVbr/hono-pug)**: a middleware to render Pug templates with Hono
-- **[LIR interpreter](https://github.com/LucasVbr/interpreteur-lir)**: an interpreter for a small language, written in Java by a team of five students
+- **[LIR interpreter](https://github.com/LucasVbr/lir-interpreter)**: an interpreter for a small language, written in Java by a team of five students
 
 ### Tools
 
