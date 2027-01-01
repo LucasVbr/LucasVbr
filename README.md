@@ -14,7 +14,7 @@ I like knowing how things work under the hood, so I also run my own server, buil
 ### Tools
 
 - **Work:** PHP, Drupal, Flutter
-- **Side projects:** TypeScript, SvelteKit, Svelte 5, Storybook, Docker, OCaml
+- **Side projects:** TypeScript, SvelteKit, Svelte 5, Hono, Bun, Storybook, Docker, OCaml
 
 ### Contact
 
